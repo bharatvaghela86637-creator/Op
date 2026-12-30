@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">UltraAI</string>
+    <string name="alex_name">ALEX</string>
+    <string name="online_status">Online</string>
+    <string name="offline_preview_status">Local Preview</string>
+    <string name="status_ready">ALEX is ready</string>
+    <string name="status_listening">ALEX is listening…</string>
+    <string name="status_thinking">ALEX is thinking…</string>
+    <string name="status_speaking">ALEX is speaking…</string>
+
+    <string name="action_transcript">Chat transcript</string>
+    <string name="action_voice_studio">Voice studio</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_mic_start">Start voice input</string>
+    <string name="action_mic_stop">Stop listening</string>
+    <string name="action_send">Send message</string>
+    <string name="action_mute">Mute voice</string>
+    <string name="action_unmute">Unmute voice</string>
+    <string name="action_stop_speaking">Stop speaking</string>
+    <string name="action_repeat">Repeat last response</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear_chat">Clear conversation</string>
+    <string name="action_replay_message">Replay message audio</string>
+    <string name="action_preview_voice">Preview ALEX voice</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_grant_mic">Allow Microphone</string>
+
+    <string name="input_placeholder">Message ALEX…</string>
+    <string name="firebase_notice_short">AI features require Firebase — showing clearly labeled sample responses with live on-device voice.</string>
+    <string name="mic_permission_rationale">Microphone access lets ALEX hear your voice in English, Hindi, or Gujarati. Audio is only captured while you actively tap the mic.</string>
+    <string name="mic_permission_denied">Microphone permission is off. You can keep typing or allow mic access in Settings.</string>
+    <string name="emotion_transparency_note">ALEX adapts expressions from the words and tone of your conversation only — no camera or facial analysis is used.</string>
+    <string name="empty_transcript_title">No messages yet</string>
+    <string name="empty_transcript_hint">Tap the glowing microphone or send a message to start talking with ALEX.</string>
+    <string name="confirm_clear_title">Clear conversation?</string>
+    <string name="confirm_clear_body">This removes all saved messages with ALEX from this device.</string>
+    <string name="confirm">Clear</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="avatar_content_desc">ALEX animated anime holographic AI companion</string>
+    <string name="quick_prompt_hello">Say hello</string>
+    <string name="quick_prompt_joke">Tell me a joke</string>
+    <string name="quick_prompt_hindi">Speak in Hindi</string>
+    <string name="quick_prompt_gujarati">Speak in Gujarati</string>
+</resources>

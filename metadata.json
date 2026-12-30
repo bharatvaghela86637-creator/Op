@@ -1,0 +1,6 @@
+{
+  "name": "UltraAI",
+  "description": "Live anime AI companion featuring ALEX with holographic animations, emotional expressions, and multilingual voice conversation in English, Hindi, and Gujarati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
